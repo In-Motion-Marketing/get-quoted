@@ -1,0 +1,11 @@
+{
+  "name": "get-quoted",
+  "version": "0.1.0",
+  "description": "Answer journalist requests on HARO, Connectively, Qwoted and more in your own words. Claude interviews you and helps you find the angle, then drafts a short answer, or coaches you to write it where AI answers aren't allowed. You send it.",
+  "author": { "name": "In Motion Marketing", "url": "https://inmotionmktg.com" },
+  "homepage": "https://inmotionmktg.com/resources/get-quoted/",
+  "repository": "https://github.com/In-Motion-Marketing/get-quoted",
+  "license": "MIT",
+  "keywords": ["haro", "journalist-requests", "public-relations", "digital-pr", "expert-sources", "connectively", "qwoted"],
+  "skills": ["./get-quoted/"]
+}

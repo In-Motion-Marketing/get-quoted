@@ -1,0 +1,12 @@
+{
+  "name": "get-quoted",
+  "description": "Marketplace that publishes the get-quoted plugin",
+  "owner": { "name": "In Motion Marketing", "url": "https://inmotionmktg.com" },
+  "plugins": [
+    {
+      "name": "get-quoted",
+      "source": "./",
+      "description": "Answer journalist requests on HARO, Connectively, Qwoted and more in your own words. Claude interviews you, then drafts a short answer or coaches you to write it. You send it."
+    }
+  ]
+}

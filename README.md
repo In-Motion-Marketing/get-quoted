@@ -66,7 +66,14 @@ CONTRIBUTING.md
 
 ### Claude Code
 
-Copy the skill folder into your personal skills directory:
+Inside a Claude Code session:
+
+```
+/plugin marketplace add In-Motion-Marketing/get-quoted
+/plugin install get-quoted@get-quoted
+```
+
+Or copy the skill folder into your personal skills directory instead:
 
 ```bash
 git clone https://github.com/In-Motion-Marketing/get-quoted.git
